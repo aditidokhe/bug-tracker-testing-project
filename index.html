@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bug Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Bug Tracker</h1>
+
+    <form id="bugForm">
+      <input type="text" id="bugTitle" placeholder="Bug Title" required />
+      <select id="bugStatus">
+        <option value="Open">Open</option>
+        <option value="In Progress">In Progress</option>
+        <option value="Resolved">Resolved</option>
+      </select>
+      <button type="submit">Add Bug</button>
+    </form>
+
+    <ul id="bugList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
